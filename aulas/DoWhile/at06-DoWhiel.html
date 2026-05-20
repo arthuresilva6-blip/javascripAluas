@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 6 - Do While</title>
+</head>
+<body>
+    <script>
+        let numeroSecreto = Math.floor(Math.random() * 12) + 1 ;
+        let numero =  parseInt(prompt("Digite um número inteiro aleatório de 1 á 12."))
+        let tentativa = 0;
+        do{
+            alert("Número incorreto" + numero)
+            tentativa++
+            numero = parseInt(prompt("tente novamente"))
+        }while( numero!= numeroSecreto)
+        
+        alert("Você acertou! Parabéns! \n O número era: " + numeroSecreto)
+
+    </script>
+</body>
+</html>

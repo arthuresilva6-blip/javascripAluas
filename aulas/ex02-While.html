@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icom" type="image/png" href="html-5.png">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let total = 0;
+        let quntidade = 0;
+        let media = total / quntidade
+        let numero = 0;
+        while (numero !== -1){
+            numero = parseInt(prompt("Digite um número(-1 para sair)"))
+            if (numero !== -1){
+                total += numero;
+                quntidade++
+            }
+        }
+        if(quntidade > 0){
+            alert(`O total é ${total},você digitou ${quntidade} vezes e a média dos valores digitados é ${media.toFixed(2)}.`)
+        }else {
+            alert("Nenhum valor foi digitado")
+        }
+    </script>
+</body>
+</html>

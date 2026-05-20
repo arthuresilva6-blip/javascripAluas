@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 2 - Do While</title>
+</head>
+<body>
+    <script>
+        let numero;
+        let tentativa = 1;
+        let total = 0;
+        do{
+            numero = parseInt(prompt("Digite 20 números"))
+            total += numero
+            tentativa++
+        }while(tentativa <= 20)
+        alert(`a somatoria dos 20 é ${total}`)
+
+    </script>
+</body>
+</html>

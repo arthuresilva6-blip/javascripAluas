@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 1</title>
+</head>
+<body>
+    <script>
+        let P1 = parseFloat(prompt("qual é sua primeira nota"));
+        let P2 = parseFloat(prompt("qual é sua segunda nota"));
+        let P3 = parseFloat(prompt("qual é sua terceira nota"));
+
+        let peso1 = 4;
+        let peso2 = 3;
+        let peso3 = 3;
+
+        let formula = ((P1 * peso1) + (P2 * peso2) + (P3 * peso3)) / 10;
+        if (formula >= 7){
+            alert("APROVADO!")
+        } else if(formula >= 5){
+            alert("RECUPERAÇÃO!")
+        } else{
+            alert("REPROVADO!")
+        }
+
+        
+    </script>
+</body>
+</html>

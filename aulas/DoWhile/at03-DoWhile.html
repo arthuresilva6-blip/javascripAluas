@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 3 - Do While</title>
+</head>
+<body>
+    <script>
+        let coelhos = 0;
+        let ratos = 0;
+        let numero = 0;
+        let tentativa = 0;
+        do{
+            numero = parseInt(prompt("Selecione 1 para coelhos e 2 para raros"))
+            
+            if(numero == 1){
+                coelhos++
+                tentativa++
+            }else if (numero == 2){
+                ratos++
+                tentativa++
+            }
+        }while(tentativa < 5)
+        let resultado = tentativa * (coelhos / 100)
+        let resultado1 = tentativa * (ratos / 100)
+        alert(`Números totais de cobaias ${tentativa}, de coelhos ${coelhos} e de ratos ${ratos} e o precentual de coelhos ${resultado} e o precentoal de ratos ${resultado1}`); 
+
+    </script>
+</body>
+</html>

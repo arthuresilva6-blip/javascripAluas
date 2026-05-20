@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 4 - Whiel</title>
+</head>
+<body>
+    <script>
+        let cachorroquente = 100;
+        let baurusimples = 101;
+        let baurucovo = 102;
+        let hamburguer = 103;
+        let cheeseburgure = 104;
+        let refrigerante = 105;
+        let total = 0;
+        let codigo = parseInt(prompt("Qual o código do produto"));
+        let quntidade = parseInt(prompt("Quntidade do produto"));
+
+        while(codigo !== 0){
+            if(cachorroquente){
+                total += 1.70 * quntidade
+            }else if (baurusimples){
+                total += 2.30 * quntidade
+            }else if(baurucovo){
+                total += 2.60 * quntidade
+            }else if(hamburguer){
+                total += 2.40 * quntidade
+            }else if(cheeseburgure){
+                total += 2.50 * quntidade
+            }else if(refrigerante){
+                total += 1.00 *quntidade
+            }
+            codigo = parseInt(prompt("Qual o código do produto"))
+            quntidade = parseInt(prompt("Qual a quntidade do produto"))
+        }
+        alert("Você gastou o total de: " + total)
+    </script>
+</body>
+</html>

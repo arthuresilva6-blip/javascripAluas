@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 02 - For</title>
+</head>
+<body>
+    <script>
+        let inicio = parseInt(prompt("Digite o número inicial:"))
+        let fim = parseInt(prompt("Digite o número final:"))
+
+        let soma = 0;
+
+        for(let i = inicio; i <= fim; i++){
+            if(i % 3 == 0){
+                console.log(i)// Vé cada valor
+                // que da para dividir por 3
+                soma += i;
+                // Soma cada número que da para 
+                //dividir
+            }
+        }
+        
+        alert(`A soma dos multiplus de 3 é: ${soma}`)
+
+    </script>
+</body>
+</html>

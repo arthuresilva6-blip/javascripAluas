@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icom" type="image/png" href="../html-5.png">
+    <title>Exemplo 1 - Do While</title>
+</head>
+<body>
+    <script>
+        let numeroSecreto = 5;
+        let numeroPalpite;
+
+        do{
+            numeroPalpite = parseInt(prompt("Digite um palpite"))
+        }while(numeroPalpite !== numeroSecreto)
+        alert(`Parabéns! Você adivinhou o número secerto. Que era ${numeroPalpite}`)
+    </script>
+</body>
+</html>

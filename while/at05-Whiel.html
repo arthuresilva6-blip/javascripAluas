@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 5 - Whiel</title>
+</head>
+<body>
+    <script>
+        let CladiaRodirgues = 0;
+        let CarlosLuz = 0;
+        let NevesRocha = 0;
+        let Nulu = 0;
+        let Branco = 0;
+        let votos = 0;
+        let total = 0;
+
+        let Numero = parseInt(prompt("Selecione 1 para votar para a candidata Caldia Rodirgues, 2 para o candidato Carlos Luz, 3 para o candidato Neves Rocha, 4 Brancos e 5 nulos"))
+        
+        do{
+            Numero = parseInt(prompt("Selecione 1 para votar para a candidata Caldia Rodirgues, 2 para o candidato Carlos Luz, 3 para o candidato Neves Rocha, 4 Brancos e 5 nulos"))
+
+            if(Numero == 1){
+                CladiaRodirgues++
+                votos++
+            }else if(Numero == 2){
+                CarlosLuz++
+                votos++
+            }else if(Numero == 3){
+                NevesRocha++
+                votos++
+            }else if (Numero == 4){
+                Branco++
+                votos++
+            }else if(Numero == 5){
+                Nulu++
+                votos++
+            }else {
+                alert("Fim da operação!")
+            }
+        }while(Numero != 0)
+
+
+            let resultado = votos * (CladiaRodirgues / 100)
+            let resultado1 = votos * (CarlosLuz / 100)
+            let resultado2 = votos * (NevesRocha / 100)
+            let resultado3 = votos * (Branco / 100)
+            let resultado4 = votos * (Nulu / 100)
+
+            if(CladiaRodirgues > CarlosLuz && CladiaRodirgues > NevesRocha){
+                alert("Cladia Rodirgues vence as eleições")
+            }else if(CarlosLuz > CladiaRodirgues && CarlosLuz > NevesRocha){
+                alert("Carlos Luz vence as eleições")
+            }else if(NevesRocha > CarlosLuz && NevesRocha > CladiaRodirgues){
+                alert("Neves Rocha vence as eleições")
+            }else{
+                alert("EMPATE")
+            }
+            alert(`votos de cada candidato: \n Claudia Rodirgues: ${CladiaRodirgues}. \n Carlos Luz ${CarlosLuz}. \n Neves Rocha ${NevesRocha}. \n percentual de votos nulus ${resultado4} \n percentual de votos brancos ${Branco}`)
+
+
+    </script>
+</body>
+</html>

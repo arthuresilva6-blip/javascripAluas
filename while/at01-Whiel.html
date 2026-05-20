@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icom" type="image/png" href="html-5.png">
+    <title>Atividade 1 - While</title>
+</head>
+<body>
+    <script>
+        let numero = 0;
+
+        while (numero >= 0){
+            numero = parseFloat(prompt("Digite um número"));
+            if(numero >= 0){
+            alert(`Número digitado ${numero} e o seu dobro ${numero * 2}, seu quadrado ${numero ** 2}, e o seu cubo ${numero ** 3}`)
+        }
+        }
+
+        alert("Número invalido")
+    </script>
+</body>
+</html>

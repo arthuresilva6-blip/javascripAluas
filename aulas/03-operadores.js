@@ -30,3 +30,28 @@ console.log("---- Exibdindo os valores das variaves ----");
 console.log("Valor 1 é = ", valor1, "Valor 2 é = ", valor2);
 
 console.log("A soma de ", valor1, "+", valor2, "é:", valor1+valor2);
+
+// Operadores Relacionados uo comparadores
+let a = 22;
+let b = 6;
+
+
+console.log("--------")
+console.log("a =", a, "b =", b);
+console.log("a é igual ao voalor de b ?", a === b); // Compara igualdade 
+console.log("a é diferente de b ?", a != b); //diferente
+console.log("a é maior que b ?", a > b); //Maior que 
+console.log("a é menor que b ?", a < b); //Menor que
+console.log("a é maior ou igual que b ?", a >= b);
+console.log("a é menor ou igual que b ?", a <= b);
+
+let c = 6;
+
+console.log("--------")
+console.log("c =", c, "b =", b);
+console.log("c é igual ao voalor de b ?", c === b); // Compara igualdade 
+console.log("c é diferente de b ?", c != b); //diferente
+console.log("c é maior que b ?", c > b); //Maior que 
+console.log("c é menor que b ?", c < b); //Menor que
+console.log("c é maior ou igual que b ?", c >= b);
+console.log("c é menor ou igual que b ?", c <= b);

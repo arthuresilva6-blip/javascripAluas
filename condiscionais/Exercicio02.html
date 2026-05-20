@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 2</title>
+</head>
+<body>
+    <script>
+        let valor1 = parseFloat(prompt("Digite o primeiro valor"))
+        let valor2 = parseFloat(prompt("Digite o segundo valor"))
+        let valor3 = parseFloat(prompt("Digite o terceira valor"))
+
+        if (valor1 > valor2 && valor1 > valor3){
+            alert("O primeiro valor é maior que o segundo, e o terceiro")
+        }else if (valor1 < valor2 && valor2 > valor3){
+            alert("O segundo valor é maior que o primeiro, e o terceiro")
+        }else if (valor1 < valor2 && valor1 < valor3){
+            alert("O terceiro valor é maior que o segundo, e o primeiro ")
+        }else {
+            alert("Os valores são iguais!")
+        }
+    </script>
+</body>
+</html>

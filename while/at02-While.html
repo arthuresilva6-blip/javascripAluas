@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 2 - While</title>
+</head>
+
+<body>
+    <script>
+        let senhacorreta = 6565;
+        let senha = parseInt(prompt("Senha"));
+
+        while (senha !== senhacorreta) {
+            alert("Senha incorreta, digite novamenta")
+            if (senha !== senhacorreta) {
+                console.log(senha, senhacorreta)
+                senha = parseInt(prompt("digite novamenta"))
+            }
+        }
+        console.log(senha)
+        alert("Senha correta")
+    </script>
+</body>
+
+</html>
